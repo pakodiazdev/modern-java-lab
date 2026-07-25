@@ -1,0 +1,7 @@
+{
+  "explorer.compactFolders": false,
+  "workbench.iconTheme": "material-icon-theme",
+  "files.exclude": {
+    "**/*.class": true
+  }
+}
